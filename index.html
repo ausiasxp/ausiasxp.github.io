@@ -4,42 +4,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi primera web</title>
+    <title>Mi página principal</title>
+
     <style>
         body {
-            font-family: Arial;
-            background: #eef2f7;
+            font-family: Arial, sans-serif;
+            background: #f0f2f5;
             text-align: center;
             margin: 0;
         }
+
         header {
-            background: #243b55;
+            background: #202b45;
             color: white;
-            padding: 50px;
-        }
-        main {
             padding: 40px;
         }
-        button {
+
+        main {
+            padding: 50px;
+        }
+
+        .boton {
+            display: inline-block;
             background: #3867d6;
             color: white;
-            border: none;
             padding: 15px 25px;
             border-radius: 8px;
-            cursor: pointer;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .boton:hover {
+            background: #244ba8;
         }
     </style>
 </head>
+
 <body>
+
     <header>
-        <h1>¡Mi primera página web!</h1>
-        <p>Creada con GitHub Pages</p>
+        <h1>Mi página web</h1>
+        <p>Bienvenido a mi sitio web</p>
     </header>
 
     <main>
-        <h2>Bienvenido</h2>
-        <p>Esta es mi primera página de ejemplo.</p>
-        <button onclick="alert('¡Hola!')">Haz clic aquí</button>
+        <h2>Mis proyectos</h2>
+        <p>Selecciona el proyecto que quieres visitar:</p>
+
+        <a href="DibujoDiario.html" class="boton">
+            Acceder a Dibujo Diario
+        </a>
     </main>
+
 </body>
 </html>
